@@ -10,8 +10,8 @@
 
 [发布说明](https://github.com/Ylh1028/Dayan-Divination/releases/tag/v2.2) · [SHA256SUMS.txt](https://github.com/Ylh1028/Dayan-Divination/releases/download/v2.2/SHA256SUMS.txt)
 
-文件大小：1717856924 bytes；SHA-256：`4f227f6a2c4455e5345c68c2196d73e5ae3298be7020b5538c5ec447ea749339`。
-构建源码提交：`35bac44e8710def2c1da8ef83f1866f49dfb7575`；本次最终 EXE 正常 Windows 桌面验收 PASS（用户反馈）。严格断网及跨设备测试 NOT TESTED。先前 Codex 受限环境启动失败未在正常桌面复现，环境差异和底层根因尚未确认。
+附件大小、SHA-256及对应源码提交以[发布说明](https://github.com/Ylh1028/Dayan-Divination/releases/tag/v2.2)和 `SHA256SUMS.txt` 为准。
+`v2.2` Tag 保持指向原始提交 `35bac44e8710def2c1da8ef83f1866f49dfb7575`。后续同版本联系方式更新附件与该 Tag 的源码不同，附件对应的准确提交及实际验收结果记录在发布说明中。
 
 下载后放到有写入权限的文件夹，双击启动；内置模型与推理引擎，无需安装 Python、Node.js 或另启模型服务。请保留用户数据目录。第三方模型来源、许可及尚未独立核实的转换记录详见本文许可说明与 `docs/MODEL.md`。
 

@@ -213,7 +213,7 @@ function App() {
       <p className="copyright">© 2026 寒肄｜版权所有，保留所有未明确授予的权利。<br/>本项目源码公开，仅限非商业用途。<br/>转载、修改及二次发布须保留作者署名、注明原始出处，并继续遵守非商业使用限制。</p>
       <p className="project-link">GitHub 项目地址：<a href="https://github.com/Ylh1028/Dayan-Divination" target="_blank" rel="noopener noreferrer">https://github.com/Ylh1028/Dayan-Divination</a></p>
       <p className="project-link">第三方模型文件来源：<a href="https://huggingface.co/gguf/Qwen3.5-2B-GGUF" target="_blank" rel="noopener noreferrer">gguf/Qwen3.5-2B-GGUF（Q4_K_M）</a><br/>原始模型项目：<a href="https://huggingface.co/Qwen/Qwen3.5-2B" target="_blank" rel="noopener noreferrer">Qwen/Qwen3.5-2B</a></p>
-      <p className="author-contacts"><span>QQ：2819488370</span><span>微信：Wlx04797</span><span>邮箱：2819488370@qq.com</span></p>
+      <p className="author-contacts"><span>QQ：1844155688</span><span>微信：Wlx04797</span><span>邮箱：1844155688@qq.com</span></p>
       <p className="custom-note">如需定制可联系</p>
     </footer>
     {questionOpen && <div className="modal-backdrop" role="dialog" aria-modal="true"><div className="question-dialog"><span className="eyebrow">新一轮起卦</span><h2>心有所问，可先录之</h2><p>亦可不问，直接起卦。问题只保存在本机；不填写时不会调用本地 AI。</p><textarea autoFocus maxLength={1000} value={questionDraft} onChange={(event) => setQuestionDraft(event.target.value)} placeholder="心有所问，尽可写于此……"/><div className="dialog-actions"><button className="button reset" onClick={() => setQuestionOpen(false)}>取消</button><button className="button reset" onClick={() => begin('')}>直接起卦</button><button className="button primary" onClick={() => begin(questionDraft)} disabled={!questionDraft.trim()}>带着问题起卦</button></div></div></div>}
